@@ -1,6 +1,6 @@
 {
   "pc": {
-    "version": "1.2.0",
+    "version": "1.3.0",
     "notes": [
       "Icône Omnia dans la zone de notification (ouvrir / quitter la veille).",
       "Nouvelle page Paramètres > Mises à jour : version du PC, version de l'appli smartphone, nouveautés.",
@@ -8,10 +8,14 @@
     ]
   },
   "mobile": {
-    "version": "1.2.0",
+    "version": "1.3.0",
     "notes": [
       "Nouvel écran d'accueil : barre du haut, choix du mode, menus plus clairs.",
-      "Nouvelle page Réglages > Mise à jour de l'appli : version installée, nouveautés, lien vers Google Play."
+      "Nouvelle page Réglages > Mise à jour de l'appli : version installée, nouveautés, lien vers Google Play.",
+      "Correction : la restauration des clés API depuis la sauvegarde Google fonctionne maintenant après saisie du code.",
+      "Nouveau : notification « Demander à Omnia » et tuile des réglages rapides, pour poser une question par-dessus une autre appli.",
+      "Page Mémoire repensée : cartes, recherche, glisser pour oublier (avec annulation).",
+      "Fermeture d'une autre appli plus fiable, avec une réponse honnête quand Android ne le permet pas."
     ],
     "url": "https://play.google.com/store/apps/details?id=com.atlas.atlas_mobile"
   }
